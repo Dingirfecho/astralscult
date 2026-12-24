@@ -116,3 +116,9 @@ footer .brand{color:#e9f7f4}
 }
 @media(max-width:480px){.acts,.acts .btn{width:100%}.sign{padding:16px 18px}.say{gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cord,.body{animation:none}.lid{transition-duration:.01s}}
+
+.manifesto{background:#080406}
+.manifesto .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) 5vw}
+.manifesto h2{grid-column:1/-1;font-size:clamp(36px,6.6vw,88px);max-width:14ch;color:var(--hot)}
+.manifesto p{font-size:clamp(19px,1.9vw,24px);line-height:1.5}
+@media(max-width:860px){.manifesto .in{grid-template-columns:minmax(0,1fr)}}
