@@ -82,7 +82,8 @@ select{font:16px var(--text);color:var(--ink);background:var(--cold);border:0;mi
 .rules{list-style:none;margin:34px 0 0;padding:0;display:grid;font-size:20px;line-height:1.4}
 .rules li{padding:18px 0;border-top:2px solid #141a05;max-width:46ch}
 .join :focus-visible{outline-color:#141a05}
-.phone{background:#06191d;color:#e9f7f4;padding:22px;border-radius:30px;border:8px solid #141a05;display:grid;gap:16px;align-content:start;min-height:420px;grid-template-rows:auto 1fr auto auto}
+.phone{background:#06191d;color:#e9f7f4;padding:22px;border-radius:30px;border:8px solid #141a05;display:grid;gap:16px;align-content:start;min-height:420px;grid-template-rows:auto 1fr auto auto auto}
+.adult{font-size:15px;text-align:center;color:#a9c9c7}
 .who{font-size:18px;padding-bottom:14px;border-bottom:1px solid #2a5157}
 .bubble{white-space:pre-line;background:#17575f;padding:14px 16px;border-radius:16px 16px 3px 16px;align-self:end;justify-self:end;overflow-wrap:anywhere;font-size:16px}
 .bubble.in-b{background:#0f2f35;border-radius:16px 16px 16px 3px;justify-self:start}
