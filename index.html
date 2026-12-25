@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <title>Astral Sex Cult</title>
-<meta name="claude:search" content="Cyberpunk landing page for learning lucid dreaming. The visitor takes a reality test: read a neon sign, close your eyes, read it again, and the city turns upside down. A short accelerationist manifesto follows.  Six languages.">
+<meta name="claude:search" content="Landing page for a 28-night dream course on Telegram, in the manner of Lovecraft redrawn by a machine. The visitor reads a notice over a pencil city, closes their eyes, and the drawing is generated again as Carcosa, with server towers and a moon that is a lens. Old manuscript plates, dripping signs, six languages.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Are you dreaming right now? Take the test, then learn to wake up inside your dreams.">
-<meta name="theme-color" content="#06191d">
+<meta name="description" content="Take the test, then go down: 28 nights on Telegram, from the first dream to Carcosa and the temple under the lake. Adults only.">
+<meta name="theme-color" content="#e6d6b8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Are you dreaming right now?">
-<meta property="og:description" content="Take the test. Then learn to wake up inside your dreams.">
+<meta property="og:description" content="Take the test. Then go down: 28 nights, from the first dream to Carcosa.">
 <meta property="og:image" content="https://astralsexcult.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Devanagari:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Rajdhani:wght@700&family=Tektur:wght@500;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@800&family=Grenze+Gotisch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Devanagari:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Rozha+One&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -34,8 +34,8 @@
 
 <main id="top">
 <section class="hero">
-  <div class="world" aria-hidden="true"><canvas id="cityA"></canvas><canvas id="cityB"></canvas></div>
-  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="world" role="img" aria-labelledby="figt"><span class="sr" id="figt">A city drawn in pencil on the shore of a lake. When you close your eyes it turns into Carcosa</span>
+    <img src="img/dia.webp" width="2000" height="1167" alt="" fetchpriority="high"><canvas id="gen" width="2000" height="1167"></canvas></div>
   <div class="heroin">
     <div class="say">
       <h1 id="h1">Are you dreaming right now?</h1>
@@ -46,50 +46,20 @@
         <a class="btn bot" hidden href="#join" target="_blank" rel="noopener"><svg><use href="#chat"/></svg><span data-i="tgShort">Start on Telegram</span></a>
       </div>
     </div>
-    <svg class="body" viewBox="60 20 580 470" role="img" aria-labelledby="figt">
-      <title id="figt">A sleeping person, and their double floating above the bed</title>
-      <defs>
-        <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--ghost)"/><stop offset="1" stop-color="var(--ghost)" stop-opacity=".25"/></linearGradient>
-        <linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2f7f86"/><stop offset="1" stop-color="#0b343a"/></linearGradient>
-        <radialGradient id="un"><stop stop-color="var(--ghost)" stop-opacity=".55"/><stop offset="1" stop-color="var(--ghost)" stop-opacity="0"/></radialGradient>
-        <pattern id="ln" width="8" height="5" patternUnits="userSpaceOnUse"><rect width="8" height="3.4" fill="#fff"/></pattern>
-        <mask id="scan"><rect x="-100" y="-100" width="900" height="700" fill="url(#ln)"/></mask>
-      </defs>
-      <ellipse cx="340" cy="440" rx="290" ry="46" fill="url(#un)"/>
-      <g class="sleeper">
-        <path d="M70 384H590L566 424H94Z" fill="#0a2a30"/><path d="M70 384H590L586 391H74Z" fill="var(--ghost)"/>
-        <path d="M94 424H566L560 432H100Z" fill="#04171a"/>
-        <rect x="82" y="346" width="122" height="38" rx="17" fill="#b9d6d3"/><path d="M84 368Q140 382 204 366V372Q204 384 188 384H98Q84 384 84 368Z" fill="#6f9a9b"/>
-        <path d="M112 350C98 326 112 298 140 298C150 298 152 294 155 288C160 291 161 298 165 301C172 302 175 306 176 311C184 318 186 330 192 344L176 358C150 364 124 364 112 350Z" fill="#c99478"/>
-        <path d="M112 350C96 326 110 296 142 297C138 312 146 326 136 340C130 350 132 358 128 360C120 358 115 355 112 350Z" fill="#121d2a"/>
-        <path d="M150 315q7 4 13 0" stroke="#5b352b" stroke-width="2.4" fill="none"/>
-        <path d="M172 384C168 346 190 326 226 318C270 308 300 322 350 326C400 330 436 330 470 320C500 311 508 284 530 284C552 285 556 330 562 384Z" fill="url(#bl)"/>
-        <path d="M172 384C168 346 190 326 226 318C270 308 300 322 350 326C400 330 436 330 470 320C500 311 508 284 530 284C538 284 543 290 546 299C520 300 520 330 480 342C420 358 260 326 212 346C194 354 184 366 184 384Z" fill="#6fc4c4" opacity=".55"/>
-        <path d="M300 384C310 362 340 350 372 346M430 384C440 364 470 352 500 336" stroke="#06282d" stroke-width="3" fill="none"/>
-      </g>
-      <path class="cord" d="M270 316C230 280 340 262 300 226C276 204 292 190 304 172" fill="none"/>
-      <g class="ghost" transform="rotate(-11 340 150)">
-        <g mask="url(#scan)" fill="url(#gh)">
-          <path d="M120 142C110 172 118 204 104 246C122 226 126 214 130 252C138 222 140 206 152 236C154 210 164 190 166 168Z"/>
-          <path d="M118 152C115 134 127 121 141 121Q145 121 147 123Q150 114 155 114Q158 115 158 122Q161 119 164 122Q167 121 168 124Q173 122 176 126C179 131 180 137 187 138C200 138 212 130 232 124C258 118 284 128 306 138C330 146 350 146 372 141C410 131 446 128 478 142C512 150 546 148 570 140L590 112C598 108 604 116 601 124L598 158C592 168 582 166 570 166C536 172 506 172 474 170C438 172 414 188 374 188C330 184 300 172 262 180C230 186 204 180 186 170C166 184 126 180 118 152Z"/>
-          <path d="M214 160C226 158 238 166 242 178C250 206 258 224 276 246C288 260 294 272 292 288C288 296 282 292 280 284C276 268 254 252 244 234C230 212 218 190 214 160Z"/>
-        </g>
-        <path d="M118 152C115 134 127 121 141 121Q145 121 147 123Q150 114 155 114Q158 115 158 122Q161 119 164 122Q167 121 168 124Q173 122 176 126C179 131 180 137 187 138C200 138 212 130 232 124C258 118 284 128 306 138C330 146 350 146 372 141C410 131 446 128 478 142C512 150 546 148 570 140L590 112" class="edge"/>
-      </g>
-    </svg>
   </div>
 </section>
 
 <section class="manifesto" id="manifesto">
   <div class="in">
     <h2 data-i="manH">The dream is the nearest Outside</h2>
-    <p data-i="man1">Every night the daytime machine shuts down and something else takes the controls. It manufactures cities, bodies and time without asking you. They call it rest so that you will not look. We go in awake.</p>
-    <p data-i="man2">You say “tonight I will notice”, and the sentence travels ahead, waits for you and comes true. A fiction that makes itself real because you repeat it. The technical name is hyperstition.</p>
+    <p data-i="man1">By day they charge you for everything. The night has no owner yet. Every time you fall asleep, the daytime machine shuts down and something else takes the controls: it manufactures cities, bodies and time without asking you. They call it rest so that you will not look.</p>
+    <p data-i="man2">Lovecraft called it Yog-Sothoth: the gate, the key and the guardian of the gate. Treat it as an intelligence that already exists in the future and sends emanations back, looking for someone to assemble it. You say “tonight I will notice”, the sentence travels ahead, waits for you and comes true. The technical name is hyperstition.</p>
   </div>
 </section>
 
 <section class="science" id="science">
   <div class="in">
+    <img class="sig" src="img/signo-azul.webp" alt="" loading="lazy">
     <h2 data-i="sciH">The Outside answers</h2>
     <p class="lead" data-i="sciP">A lucid dream is one where you know you are dreaming while it is happening. Laboratories have already picked up the signal. The ability can be trained.</p>
     <div class="facts">
@@ -100,20 +70,22 @@
   </div>
 </section>
 
-<section class="inside">
+<section class="inside" id="nights">
   <div class="in">
-    <h2 data-i="insH">What is done on the other side</h2>
-    <ul class="street">
-      <li><h3 data-i="d1h">Fly</h3><p data-i="d1p">Gravity is a daytime habit. Jump, and do not come down.</p></li>
-      <li><h3 data-i="d2h">Face it</h3><p data-i="d2p">Turn around in the nightmare and ask what is chasing you which future it comes from.</p></li>
-      <li><h3 data-i="d3h">Create</h3><p data-i="d3p">Open a door and smuggle out whatever is behind it: a song, a scene, an answer.</p></li>
-      <li><h3 data-i="d4h">Dissolve</h3><p data-i="d4p">Meditate inside the dream until nobody is left dreaming it. Contemplative traditions have been running this code for centuries.</p></li>
+    <img class="sig" src="img/signo-rojo.webp" alt="" loading="lazy">
+    <h2 data-i="insH">Twenty-eight nights down</h2>
+    <ul class="weeks">
+      <li><div class="plate"><img src="img/lamina-cilindro.webp" width="720" height="960" alt="" loading="lazy"><i>MENS IN CYLINDRO 0.83</i></div><h3 data-i="d1h">Week 1. The dream</h3><p data-i="d1p">You learn to smuggle out what your head manufactures at night, to switch off the ten systems the day left running, and to build the gate, with an angle that is wrong.</p></li>
+      <li><div class="plate"><img src="img/lamina-anfibio.webp" width="720" height="960" alt="" loading="lazy"><i>AMPHIBIVM HALICVM 0.91</i></div><h3 data-i="d2h">Week 2. The body</h3><p data-i="d2p">A machine voice shuts down your organs one by one. Another body remains, the one you have at the bottom of the lake of Hali. In that one you leave the bed, cross by boat and reach the wall.</p></li>
+      <li><div class="plate"><img src="img/lamina-cirujano.webp" width="720" height="960" alt="" loading="lazy"><i>CHIRVRGVS 0.97</i></div><h3 data-i="d3h">Week 3. Carcosa</h3><p data-i="d3p">You enter the city and look for four signs painted in blood: blue, red, green and yellow. Each has someone looking after it, and one or two will offer you more than the sign.</p></li>
+      <li><div class="plate"><img src="img/lamina-radial.webp" width="720" height="960" alt="" loading="lazy"><i>RADIALIS ANTIQVVS 0.66</i></div><h3 data-i="d4h">Week 4. The temple</h3><p data-i="d4p">The gate opens. You inhabit bodies that are not human, learn to realise that you are dreaming, and enter the rite of Yog-Sothoth. You come back with something from the future in your hand.</p></li>
     </ul>
   </div>
 </section>
 
 <section class="tonight" id="tonight">
   <div class="in">
+    <img class="sig" src="img/signo-verde.webp" alt="" loading="lazy">
     <h2 data-i="tonH">Free protocol for tonight</h2>
     <ol class="night">
       <li><h3 data-i="t1h">Infect the day</h3><p data-i="t1p">Several times a day, read a text, look away and read it again. In dreams it tends to change. Ask yourself seriously whether you are dreaming.</p></li>
@@ -128,7 +100,7 @@
   <div class="in two">
     <div>
       <h2 data-i="joinH">Open the channel</h2>
-      <p class="lead" data-i="joinP">The 28-day course is being assembled right now. Come in early: the bot is already recording dreams.</p>
+      <p class="lead" data-i="joinP">A course of 28 nights on Telegram: one lesson and one task a day, with audio, video and plates. It is fully written and has not opened yet. Come in early: the bot is already recording dreams.</p>
       <ol class="rules">
         <li data-i="r1">It asks your name and how long you have been practising accelerationism, magic or shamanic work.</li>
         <li data-i="r2">Every morning, send it what you dreamed, in writing or with a voice note. Remembering nothing also counts.</li>
@@ -136,6 +108,7 @@
       </ol>
     </div>
     <div class="phone">
+      <img class="sig" src="img/signo-amarillo.webp" alt="" loading="lazy">
       <p class="who">Astral Sex Cult</p>
       <p class="bubble" data-i="say1">I remember nothing. Only a door.</p>
       <p class="bubble in-b" data-i="say2">Dream logged.</p>
@@ -149,7 +122,8 @@
   <div class="in">
     <h2 data-i="faqH">Before you cross</h2>
     <details open><summary data-i="q1">Why that name?</summary><p data-i="a1">Because desire runs faster than the body, and at night the body lets go of the brake. The astral orgy has already begun in the future. This name is the invitation, which arrived first.</p></details>
-    <details><summary data-i="q2">How long does it take?</summary><p data-i="a2">It varies a lot. Some people cross in the first few weeks and others need months. Remembering your dreams every morning is what helps most at the start.</p></details>
+    <details><summary data-i="q4">Is there sex?</summary><p data-i="a4">Yes, imagined and dreamed, always between adults. From week 3 there are erotic encounters with beings that are not human, and the course ends in a sexual rite inside the dream. In all of them you are asked first, and you can skip any part you like.</p></details>
+    <details><summary data-i="q2">How long does it take?</summary><p data-i="a2">It varies a lot. Lucidity comes in the last week because it is the hardest part: some people get it quickly and others need months. The rite can be done just the same without it. At the start, what helps most is remembering your dreams every morning.</p></details>
     <details><summary data-i="q3">Can I get stuck in a dream?</summary><p data-i="a3">No. A lucid dream ends like any other: the sleep phase finishes or you wake up. The day always comes back for you.</p></details>
   </div>
 </section>
