@@ -92,6 +92,7 @@ fieldset input:focus-visible+span{outline:3px solid #141a05;outline-offset:3px}
 .who{font-size:18px;padding-bottom:14px;border-bottom:1px solid #2a5157}
 .bubble{white-space:pre-line;background:#17575f;padding:14px 16px;border-radius:16px 16px 3px 16px;align-self:end;justify-self:end;overflow-wrap:anywhere;font-size:16px}
 .num{text-align:center;color:#a9c9c7}
+.num+.ig{display:block;width:fit-content;margin-inline:auto;color:#a9c9c7}
 
 .faq h2{margin-bottom:30px}
 details{border-top:2px solid var(--cold)}
@@ -100,6 +101,7 @@ details p{max-width:66ch;padding-bottom:24px;color:var(--soft)}
 footer{background:#020c0e;padding-block:34px;color:#a9c9c7}
 footer .in{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:baseline;font-size:15px}
 footer .brand{color:#e9f7f4}
+.ig{display:inline-block;padding:10px 0;color:inherit;text-underline-offset:5px}
 
 @media(max-width:860px){
  nav{display:none}
