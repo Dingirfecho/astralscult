@@ -1,6 +1,6 @@
 {
   // The only place to set the course bot (Telegram username, without @). While it is empty, the site hides every contact.
-  const BOT = '';
+  const BOT = 'xenosexbot';
   const $ = id => document.getElementById(id), root = document.documentElement;
   const store = {get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} }};
   let lang = store.get('asc-lang');
