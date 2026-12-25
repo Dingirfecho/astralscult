@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Astral Sex Cult</title>
-<meta name="claude:search" content="Cyberpunk landing page for learning lucid dreaming. The visitor takes a reality test: read a neon sign, close your eyes, read it again, and the city turns upside down. A short accelerationist manifesto follows. Ends with a link to the 28-day course bot on Telegram. Six languages.">
+<meta name="claude:search" content="Cyberpunk landing page for learning lucid dreaming. The visitor takes a reality test: read a neon sign, close your eyes, read it again, and the city turns upside down. A short accelerationist manifesto follows.  Six languages.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Are you dreaming right now? Take the test, then learn to wake up inside your dreams.">
 <meta name="theme-color" content="#06191d">
@@ -25,7 +25,7 @@
   <nav>
     <a href="#science" data-i="nav1">Is it real?</a>
     <a href="#tonight" data-i="nav2">Tonight</a>
-    <a href="#join" data-i="nav3">Connect</a>
+    <a class="needs-bot" hidden href="#join" data-i="nav3">Connect</a>
   </nav>
   <label class="lang"><span class="sr" data-i="lang">Language</span>
     <select id="lang"></select>
@@ -43,7 +43,7 @@
       <p class="sign" id="sign" aria-live="polite">Shift over. Sleep eight hours and return to production.</p>
       <div class="acts">
         <button class="btn" id="blink" type="button">Close your eyes</button>
-        <a class="btn bot" href="https://t.me/USUARIO_DEL_BOT" target="_blank" rel="noopener"><svg><use href="#chat"/></svg><span data-i="tgShort">Start on Telegram</span></a>
+        <a class="btn bot" hidden href="#join" target="_blank" rel="noopener"><svg><use href="#chat"/></svg><span data-i="tgShort">Start on Telegram</span></a>
       </div>
     </div>
     <svg class="body" viewBox="60 20 580 470" role="img" aria-labelledby="figt">
@@ -124,7 +124,7 @@
   </div>
 </section>
 
-<section class="join" id="join">
+<section class="join needs-bot" id="join" hidden>
   <div class="in two">
     <div>
       <h2 data-i="joinH">Open the channel</h2>
@@ -139,7 +139,7 @@
       <p class="who">Astral Sex Cult</p>
       <p class="bubble" data-i="say1">I remember nothing. Only a door.</p>
       <p class="bubble in-b" data-i="say2">Logged. Day 1 of 28.</p>
-      <a class="btn bot" href="https://t.me/USUARIO_DEL_BOT" target="_blank" rel="noopener"><svg><use href="#chat"/></svg><span data-i="send">Open in Telegram</span></a>
+      <a class="btn bot" hidden href="#join" target="_blank" rel="noopener"><svg><use href="#chat"/></svg><span data-i="send">Open in Telegram</span></a>
     </div>
   </div>
 </section>

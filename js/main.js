@@ -1,6 +1,6 @@
 {
-  // The only place to change the course bot (Telegram username, without @).
-  const BOT = 'USUARIO_DEL_BOT';
+  // The only place to set the course bot (Telegram username, without @). While it is empty, the site hides every contact.
+  const BOT = '';
   const $ = id => document.getElementById(id), root = document.documentElement;
   const store = {get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} }};
   let lang = store.get('asc-lang');
@@ -19,7 +19,7 @@
     for (const e of document.querySelectorAll('[data-i]')) e.textContent = I18N[lang][e.dataset.i];
     $('figt').textContent = I18N[lang].fig;
     // The bot opens in the language chosen here.
-    for (const e of document.querySelectorAll('.bot')) e.href = `https://t.me/${BOT}?start=${lang}`;
+    for (const e of document.querySelectorAll('.bot')) if (BOT) e.href = `https://t.me/${BOT}?start=${lang}`;
     hero();
   }
 
@@ -41,5 +41,6 @@
   // Look away from the tab and its title changes too.
   const title = document.title;
   document.addEventListener('visibilitychange', () => { document.title = document.hidden ? I18N[lang].h1 : title; });
+  for (const e of document.querySelectorAll('.bot,.needs-bot')) e.hidden = !BOT;
   render();
 }
